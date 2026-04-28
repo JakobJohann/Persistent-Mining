@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.jakobify.persistentmining.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerGamePacketListenerImplMixin",
+    "ServerPlayerMixin",
+    "ServerPlayerGameModeMixin"
+  ],
+  "client": [
+    "client.MultiPlayerGameModeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

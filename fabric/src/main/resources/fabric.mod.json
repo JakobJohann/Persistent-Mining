@@ -1,24 +1,31 @@
 {
   "schemaVersion": 1,
-  "id": "persistentmining",
+  "id": "${mod_id}",
   "version": "${version}",
-  "name": "Persistent Mining",
-  "description": "Shared Architectury base for Persistent Mining.",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
   "authors": [
-    "Jakobify"
+    "${mod_authors}"
   ],
-  "license": "CC0-1.0",
+  "license": "${mod_license}",
+  "icon": "persistent_mining.png",
   "environment": "*",
   "entrypoints": {
     "main": [
       "com.jakobify.persistentmining.fabric.PersistentMiningFabric"
+    ],
+    "modmenu": [
+      "com.jakobify.persistentmining.fabric.client.PersistentMiningModMenu"
     ]
   },
+  "mixins": [
+    "persistent_mining.mixins.json"
+  ],
   "depends": {
-    "fabricloader": ">=0.19.2",
-    "minecraft": "~1.21.1",
+    "fabricloader": ">=${fabric_loader_version}",
+    "minecraft": "${minecraft_version}",
     "java": ">=21",
-    "architectury": ">=13.0.8",
-    "fabric-api": "*"
+    "fabric-api": "*",
+    "yet_another_config_lib_v3": "*"
   }
 }
